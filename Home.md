@@ -1,0 +1,9 @@
+[Escrow account](https://www.immigration-residency.eu/real-estate/escrow-account/) - is an agreement made under contractual provisions between the parties to the transaction, whereby an independent, trustworthy third party (usually a bank) receives and pays out money or documents for the parties to the transaction, the timing of such disbursement by the third party being dependent on the fulfillment contractually agreed conditions of the contracting parties. It is widely used to aid in sales / purchase transactions like buying a property, minimizing risk between the parties, and providing a mechanism that ensures trust and confidence.
+
+The buyer, seller and bank sign an agreement in which they agree on the necessary documents, terms and conditions and other terms required to close the deal, as well as any critical milestones along the way. A trustee - the bank, acts as an impartial holder of the money or documents, thus keeping the risk of fraud for both parties to a minimum.
+
+Although escrow accounts are generally used during a real estate transaction, in practice they can be used in any transaction that seeks to reduce risks for all parties, for example:
+
+Buying a used car where the money can be released after a warranty period has expired.
+Deposits for renting an apartment, in which the money is released after the tenant moves out according to the condition of the property.
+Provision of construction work for which the money can be released in whole or in part if the construction work has been completed according to a defined standard or if defined stages (milestones) of the work have been completed.
